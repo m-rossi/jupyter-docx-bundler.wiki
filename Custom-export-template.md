@@ -4,7 +4,7 @@ This can be an issue because it uses the paper size `letter` as default. For exa
 
 If you want to modify it you need to provide one. I will walk you through the setps:
 
-1. Download the reference docx-file with `pandoc --print-default-data-file reference.docx > reference.docx`
+1. Download the reference docx-file with `pandoc -o reference.docx --print-default-data-file reference.docx`
 2. Place it in default `--data-dir` of your os (taken from the [pandoc documentation](https://pandoc.org/MANUAL.html)):
 
     Specify the user data directory to search for pandoc data files. If this option is not specified, the default user data directory will be used. This is, in UNIX:
